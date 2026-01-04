@@ -1,0 +1,2 @@
+# mcp_server_test
+Test repository created via GitHub MCP Server
